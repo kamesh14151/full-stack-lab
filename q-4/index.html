@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML5 Input Controls</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      max-width: 300px;
+    }
+    input[type="text"],
+    input[type="password"],
+    input[type="email"],
+    input[type="date"],
+    input[type="time"],
+    input[type="url"],
+    input[type="week"],
+    input[type="number"],
+    input[type="month"],
+    input[type="search"],
+    input[type="range"] {
+      width: 100%;
+      padding: 6px;
+      box-sizing: border-box;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <input type="text" value="Some text">
+    <input type="password" value="12345">
+    <input type="email" value="xyz@example.com">
+
+    <div class="row">
+      <button type="button">Button</button>
+      <label for="admin">Admin</label>
+      <input type="checkbox" id="admin" checked>
+    </div>
+
+    <input type="color" value="#0000ff">
+    <input type="date" value="2023-02-15">
+    <input type="time" value="10:21">
+    <input type="url" value="https://siteurl.com">
+    <input type="week" value="2024-W37">
+    <input type="number" value="4">
+    <input type="month" value="2024-07">
+
+    <input type="file">
+
+    <div>
+      <div class="row">
+        <input type="radio" id="html" name="language" value="HTML">
+        <label for="html">HTML</label>
+      </div>
+      <div class="row">
+        <input type="radio" id="css" name="language" value="CSS" checked>
+        <label for="css">CSS</label>
+      </div>
+    </div>
+
+    <input type="range">
+
+    <div class="row">
+      <input type="reset" value="Reset">
+      <input type="submit" value="Submit">
+    </div>
+
+    <input type="search" placeholder="Search">
+  </form>
+</body>
+</html>
