@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback Survey</title>
+</head>
+<body>
+  <form action="/submit" method="POST">
+    <fieldset>
+      <legend>Feedback Survey</legend>
+
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" minlength="2" maxlength="50" pattern="[A-Za-z\s]+" required><br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="topic">Feedback Topic:</label>
+      <select id="topic" name="topic" required>
+        <option value="" disabled selected>Select an option</option>
+        <option value="support">Customer Support</option>
+        <option value="product">Product Quality</option>
+        <option value="other">Other</option>
+      </select><br><br>
+
+      <span>Rating:</span>
+      <input type="radio" id="good" name="rating" value="good" required>
+      <label for="good">Good</label>
+      <input type="radio" id="average" name="rating" value="average">
+      <label for="average">Average</label>
+      <input type="radio" id="poor" name="rating" value="poor">
+      <label for="poor">Poor</label><br><br>
+
+      <span>Preferences &amp; Consent:</span>
+      <input type="checkbox" id="updates" name="preferences" value="updates">
+      <label for="updates">Send updates</label>
+      <input type="checkbox" id="consent" name="consent" required>
+      <label for="consent">I agree to submit my feedback</label><br><br>
+
+      <button type="submit">Submit</button>
+    </fieldset>
+  </form>
+</body>
+</html>
